@@ -15,7 +15,7 @@ function Hero() {
         />
       </div>
       <p className="mt-4 text-lg text-muted md:text-xl">
-        ML engineer in Waterloo with a background in medical imaging and deep learning.
+        ML Engineer based in Kitchener/Waterloo.
       </p>
       <nav className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
         <a
